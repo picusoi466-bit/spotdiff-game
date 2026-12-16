@@ -1,8 +1,9 @@
 // Lantern Row — a spot-the-difference game (Node 22, standard library only). The game itself is
 // this directory's game/ folder: one static index.html a desktop browser loads offline, no library
-// and no network request. Every scene is drawn in code on canvas — Harbor Dusk, Night Market and
-// Garden Dawn, 7, 9 and 11 differences — with glowing found-markers, a found counter, timer, miss
-// counter, hints, star ratings and best scores. This program hands the entry in: it copies game/
+// and no network request. Every scene is drawn in code on canvas — Harbor Dusk, Night Market,
+// Garden Dawn and Festival Finale, 7, 9, 11 and 10 differences — with glowing found-markers,
+// sparkle bursts, floating score popups, a combo multiplier for chained finds, hint rings, a
+// found counter, timer, miss counter, confetti win screen, star ratings and best scores. This program hands the entry in: it copies game/
 // and screenshots/ from beside this file to /output and writes /output/dossier.json, the summary
 // the judge reads, with the vendored make.fun library. The four screenshots in screenshots/ are
 // real renders of the game (the first by name is the cover: mid-find, markers on, several still
